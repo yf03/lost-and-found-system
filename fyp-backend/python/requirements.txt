@@ -1,0 +1,14 @@
+# Core requirements for image_similarity.py
+Pillow>=11.0.0  # For PIL Image handling
+torch>=2.6.0    # PyTorch for tensor operations
+transformers>=4.50.0  # For CLIP model
+annoy>=1.17.0   # For vector similarity indexing
+
+# Required dependencies that will be installed automatically
+# but listed for clarity
+numpy>=2.2.0
+huggingface-hub>=0.30.0
+tqdm>=4.60.0    # Progress bars used by transformers
+requests>=2.30.0  # For API calls
+filelock>=3.0.0  # Used by transformers
+pyyaml>=6.0     # For configuration files

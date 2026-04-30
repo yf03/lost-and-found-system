@@ -1,0 +1,83 @@
+/* Filter Modal */
+.filter-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Dark background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999; /* Ensure the modal is on top */
+}
+
+/* Modal Content Styling */
+.modal-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px; /* Set width of the modal */
+  max-height: 80vh; /* Max height */
+  overflow-y: auto; /* Add vertical scroll if content exceeds height */
+  position: relative; /* Needed for positioning the close button */
+}
+
+/* Close Button with "X" */
+.close-filter-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: transparent;
+  color: #333;
+  font-size: 24px;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.3s ease;
+}
+
+.close-filter-btn:hover {
+  color: #f44336; /* Change color on hover */
+}
+
+/* Modal Content Heading */
+.modal-content h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+/* Modal Select and Input Fields */
+.modal-content label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 16px;
+  color: #4a4a4a;
+}
+
+.modal-content select,
+.modal-content input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+/* Filter Modal Button */
+/* .filter-modal button {
+  padding: 10px 20px;
+  background-color: #a8c5d5;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.3s ease;
+  font-size: 16px;
+}
+
+.filter-modal button:hover {
+  background-color: #8fb5c9;
+} */
